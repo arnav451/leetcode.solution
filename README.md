@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/arnav451/leetcode.solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/arnav451/leetcode.solution/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/arnav451/leetcode.solution/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/arnav451/leetcode.solution/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/arnav451/leetcode.solution/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/arnav451/leetcode.solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/arnav451/leetcode.solution/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/arnav451/leetcode.solution/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/arnav451/leetcode.solution/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/arnav451/leetcode.solution/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/arnav451/leetcode.solution/tree/master/0216-combination-sum-iii) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/arnav451/leetcode.solution/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/arnav451/leetcode.solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/arnav451/leetcode.solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/arnav451/leetcode.solution/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/arnav451/leetcode.solution/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/arnav451/leetcode.solution/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/arnav451/leetcode.solution/tree/master/0139-word-break) |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/arnav451/leetcode.solution/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/arnav451/leetcode.solution/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/arnav451/leetcode.solution/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/arnav451/leetcode.solution/tree/master/0733-flood-fill) |
@@ -466,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/arnav451/leetcode.solution/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/arnav451/leetcode.solution/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/arnav451/leetcode.solution/tree/master/0733-flood-fill) |
