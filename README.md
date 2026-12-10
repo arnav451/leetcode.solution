@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/arnav451/leetcode.solution/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/arnav451/leetcode.solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0748-shortest-completing-word](https://github.com/arnav451/leetcode.solution/tree/master/0748-shortest-completing-word) |
+| [0804-unique-morse-code-words](https://github.com/arnav451/leetcode.solution/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/arnav451/leetcode.solution/tree/master/0819-most-common-word) |
 | [0877-stone-game](https://github.com/arnav451/leetcode.solution/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/arnav451/leetcode.solution/tree/master/0904-fruit-into-baskets) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-shortest-completing-word](https://github.com/arnav451/leetcode.solution/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/arnav451/leetcode.solution/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/arnav451/leetcode.solution/tree/master/0796-rotate-string) |
+| [0804-unique-morse-code-words](https://github.com/arnav451/leetcode.solution/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/arnav451/leetcode.solution/tree/master/0819-most-common-word) |
 | [0917-reverse-only-letters](https://github.com/arnav451/leetcode.solution/tree/master/0917-reverse-only-letters) |
 | [1143-longest-common-subsequence](https://github.com/arnav451/leetcode.solution/tree/master/1143-longest-common-subsequence) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/arnav451/leetcode.solution/tree/master/0697-degree-of-an-array) |
 | [0748-shortest-completing-word](https://github.com/arnav451/leetcode.solution/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/arnav451/leetcode.solution/tree/master/0771-jewels-and-stones) |
+| [0804-unique-morse-code-words](https://github.com/arnav451/leetcode.solution/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/arnav451/leetcode.solution/tree/master/0819-most-common-word) |
 | [0904-fruit-into-baskets](https://github.com/arnav451/leetcode.solution/tree/master/0904-fruit-into-baskets) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/arnav451/leetcode.solution/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
