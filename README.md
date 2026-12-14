@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/arnav451/leetcode.solution/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/arnav451/leetcode.solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/arnav451/leetcode.solution/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/arnav451/leetcode.solution/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/arnav451/leetcode.solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/arnav451/leetcode.solution/tree/master/0090-subsets-ii) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/arnav451/leetcode.solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/arnav451/leetcode.solution/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/arnav451/leetcode.solution/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/arnav451/leetcode.solution/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/arnav451/leetcode.solution/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/arnav451/leetcode.solution/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/arnav451/leetcode.solution/tree/master/0187-repeated-dna-sequences) |
@@ -433,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/arnav451/leetcode.solution/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/arnav451/leetcode.solution/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/arnav451/leetcode.solution/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/arnav451/leetcode.solution/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/arnav451/leetcode.solution/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/arnav451/leetcode.solution/tree/master/0463-island-perimeter) |
