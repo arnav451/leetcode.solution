@@ -1,26 +1,21 @@
+import java.util.*;
+
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-        List<Integer> ans = new ArrayList<>();
-        int a = nums.length / 3;
-        Arrays.sort(nums);
-        
-        int count = 1;
-        for (int i = 1; i < nums.length; i++) {
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-         if (nums[i - 1] == nums[i]) {
-                count++;
-            } 
-        else {
-                if (count > a) {
-                    ans.add(nums[i - 1]);
-                }
-                count = 1;
+        List<Integer> ans = new ArrayList<>();
+
+        for(int num : nums) {
+            map.put(num, map.getOrDefault(num, 0) + 1);
+        }
+
+        for(int key : map.keySet()) {
+            if(map.get(key) > nums.length / 3) {
+                ans.add(key);
             }
         }
-        if (count > a) {
-            ans.add(nums[nums.length - 1]);
-        }
-        
+
         return ans;
     }
 }
