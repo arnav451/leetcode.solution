@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/arnav451/leetcode.solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/arnav451/leetcode.solution/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/arnav451/leetcode.solution/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/arnav451/leetcode.solution/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/arnav451/leetcode.solution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/arnav451/leetcode.solution/tree/master/0322-coin-change) |
 | [0516-longest-palindromic-subsequence](https://github.com/arnav451/leetcode.solution/tree/master/0516-longest-palindromic-subsequence) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/arnav451/leetcode.solution/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/arnav451/leetcode.solution/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/arnav451/leetcode.solution/tree/master/0229-majority-element-ii) |
+| [0264-ugly-number-ii](https://github.com/arnav451/leetcode.solution/tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/arnav451/leetcode.solution/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/arnav451/leetcode.solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/arnav451/leetcode.solution/tree/master/0349-intersection-of-two-arrays) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/arnav451/leetcode.solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/arnav451/leetcode.solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/arnav451/leetcode.solution/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/arnav451/leetcode.solution/tree/master/0264-ugly-number-ii) |
 | [0412-fizz-buzz](https://github.com/arnav451/leetcode.solution/tree/master/0412-fizz-buzz) |
 | [0504-base-7](https://github.com/arnav451/leetcode.solution/tree/master/0504-base-7) |
 | [0628-maximum-product-of-three-numbers](https://github.com/arnav451/leetcode.solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -516,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/arnav451/leetcode.solution/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/arnav451/leetcode.solution/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/arnav451/leetcode.solution/tree/master/0347-top-k-frequent-elements) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/arnav451/leetcode.solution/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
 ## Monotonic Queue
